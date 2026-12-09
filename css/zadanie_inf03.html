@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Zadanie INF03</title>
+    <style>
+        header {
+            font-size: 30px;
+            background-color: darkgreen;
+            text-align: center;
+            color: white;
+            padding: 20px
+        }
+        
+        nav {
+            display: flex;
+            flex-direction: row;
+            background-color: forestgreen;
+            color: white;
+        }
+        
+        nav h2, .kolumna {
+            flex: 1;
+            text-align: center;
+        }
+        
+        main {
+            background-color: palegreen;
+            display: flex;
+            flex-direction: row;
+            
+            
+        }
+        
+        table, td, th {
+            border: solid 1px;
+            border-collapse: collapse;
+            margin: 10px auto auto auto;
+            border-color: forestgreen;         
+        }
+        table {
+            width: 80%
+        }
+        footer {
+            background-color: darkgreen;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+	<header>Serwis konfiguracji samochodów</header>
+    <nav>
+        <h2>Samochody</h2>
+        <h2>Konfigurator</h2>
+        <h2>Kontakt</h2>
+    </nav>
+    <main>
+        <div class="kolumna">
+        <table>
+            <tr><td>BM</td><td>alfa</td><td>zielony</td><td>70000</td></tr>
+            <tr><td>BM</td><td>alfa</td><td>czarny</td><td>73000</td></tr>
+            <tr><td>BM</td><td>alfa</td><td>czarny</td><td>70000</td></tr>
+            <tr style="background-color: green"><td>BM</td><td>alfa</td><td>zielony metalik</td><td>73000</td></tr>
+            <tr><td>BM</td><td>alfa</td><td>czerwony metalik</td><td>72000</td></tr>
+            <tr><td>BM</td><td>alfa</td><td>czarny metalik</td><td>71000</td></tr>
+            </table>
+        </div>
+        
+        <div class="kolumna">
+        <table>
+            <tr><th colspan="2">Konfiguracja</th><th>Cena</th></tr>
+            <tr><td colspan="3"><img src="a1.jpg"></td></tr>
+            <tr><td>Marka</td><td>BM</td><td rowspan="2">80000</td></tr>
+            <tr><td>Model</td><td>beta</td></tr>
+            <tr><td colspan="3"><img src="a2.jpg"></td></tr>
+            <tr><td>Marka</td><td>AM</td><td rowspan="2">90000</td></tr>
+            <tr><td>Model</td><td>moto</td></tr>
+        </table>
+        </div>
+        
+        <div class="kolumna">
+            <h3>111 222 444</h3>
+        <img src="a3.png">
+        </div>
+    </main>
+    <footer>
+        Stronę wykonał: Jakub Kobiałka
+    </footer>
+</body>
+</html>
